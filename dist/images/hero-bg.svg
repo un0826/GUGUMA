@@ -1,0 +1,22 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d8c7b7"/>
+      <stop offset="0.45" stop-color="#8b7d73"/>
+      <stop offset="1" stop-color="#3a404d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1150 260) rotate(135) scale(520 340)">
+      <stop stop-color="#f2e8da" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#f2e8da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 640) rotate(90) scale(360 220)">
+      <stop stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1150" cy="260" r="520" fill="url(#glow)"/>
+  <circle cx="420" cy="640" r="360" fill="url(#orb)"/>
+  <path d="M0 680C180 620 310 540 470 520C620 500 720 560 850 610C1010 676 1160 676 1600 560V900H0V680Z" fill="#161b22" fill-opacity="0.35"/>
+  <path d="M0 760C230 690 370 690 530 730C710 776 835 790 1000 756C1210 711 1340 650 1600 610V900H0V760Z" fill="#ffffff" fill-opacity="0.08"/>
+</svg>

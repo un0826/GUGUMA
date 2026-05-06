@@ -1,0 +1,220 @@
+{
+  "profileData": {
+    "imageUrl": "/uploads/1776822199159-osly98.webp",
+    "introduction": "안녕하세요, GUGUMA(구구마)입니다.\n\n만화 작업도 진행하지만 일러스트와 캐릭터 모델링 및 배경을 위주로 작업하며 2D와 3D 분야를 접목 및 활용 가능합니다.\n\n업무 연락 및 문의는 밑에 이메일로 부탁합니다.",
+    "workEnvironment": {
+      "mainPrograms": "Clip Studio Paint, Photoshop, Blender, Substance Painter,Marvelous Designer",
+      "subPrograms": "Illustrator, After Effects, Live 2D"
+    },
+    "contact": "guguma826@gmail.com"
+  },
+  "artItems": [
+    {
+      "id": "1777429280000",
+      "title": "도령",
+      "description": "Live 2D 작업물입니다. SD이긴 해도 움직이게 하는 맛이 있네요.",
+      "images": [
+        "/uploads/1777429279985-jfulwq.webp"
+      ],
+      "category": "illustration",
+      "createdAt": "2026-04-29T02:21:20.000Z"
+    },
+    {
+      "id": "1777428993803",
+      "title": "결혼식",
+      "description": "커플까지는 생각했고 결혼까지 시키려 한 건 아닌데, 어쩌다 보니 이렇게 되었네요.",
+      "images": [
+        "/uploads/1777428993791-k1bml4.webp"
+      ],
+      "category": "sketch",
+      "createdAt": "2026-04-29T02:16:33.803Z"
+    },
+    {
+      "id": "1777428557265",
+      "title": "<약사의 혼잣말> 진시",
+      "description": "글레이징 기법으로 그렸는데, 왠지 선화랑 글레이징 전 회색 버전이 더 마음에 드네요...",
+      "images": [
+        "/uploads/1777428557251-lv3hgu.webp",
+        "/uploads/1777428557246-ah0vnh.webp",
+        "/uploads/1777428557248-eyekpk.webp"
+      ],
+      "category": "illustration",
+      "createdAt": "2026-04-29T02:09:17.265Z"
+    },
+    {
+      "id": "1777428431403",
+      "title": "드레스 데이트",
+      "description": "잘 차려입은 드레스 룩이 망가질 수 있느 공주님 안기 한 모습을 그리고 싶었습니다.",
+      "images": [
+        "/uploads/1777428431393-nzjif1.webp"
+      ],
+      "category": "sketch",
+      "createdAt": "2026-04-29T02:07:11.403Z"
+    },
+    {
+      "id": "1777428320118",
+      "title": "헤세드와 후계자",
+      "description": "긴 장발 남자의 이름은 헤세드입니다. 폴은 그의 후계자.",
+      "images": [
+        "/uploads/1777428320093-crxpds.webp"
+      ],
+      "category": "illustration",
+      "createdAt": "2026-04-29T02:05:20.118Z"
+    },
+    {
+      "id": "1776822979726",
+      "title": "순간의 평화",
+      "description": "폴케인 낙서 만화",
+      "images": [
+        "/uploads/1776822979692-p8zt6k.webp",
+        "/uploads/1776822979695-w51ani.webp",
+        "/uploads/1776822979703-l92y3b.webp",
+        "/uploads/1776822979713-6d6nvp.webp",
+        "/uploads/1776822979715-on7uos.webp",
+        "/uploads/1776822979718-8v9xfx.webp"
+      ],
+      "category": "sketch",
+      "createdAt": "2026-04-22T01:56:19.726Z"
+    },
+    {
+      "id": "1776821954919",
+      "title": "인체 공부",
+      "description": "공부 겸 사심",
+      "images": [
+        "/uploads/1776821954910-egw1pq.webp"
+      ],
+      "category": "sketch",
+      "createdAt": "2026-04-22T01:39:14.919Z"
+    },
+    {
+      "id": "1776821905365",
+      "title": "if 케인",
+      "description": "OC의 초기 설정이였던 악역 버전 케인 모습",
+      "images": [
+        "/uploads/1776821905345-bni1ae.webp"
+      ],
+      "category": "illustration",
+      "createdAt": "2026-04-22T01:38:25.365Z"
+    },
+    {
+      "id": "1776217962550",
+      "title": "이나미 라이",
+      "description": "버튜버 '이나미 라이' 캐릭터의 로우 폴리 캐릭터 모델링입니다. 지인의 생일 선물이라 모델링과 택스쳐 작업만 했지만 귀여워서 마음에 드는 작업이였습니다. ",
+      "images": [
+        "/uploads/1776217962517-jkfza5.webp"
+      ],
+      "category": "3d",
+      "createdAt": "2026-04-15T01:52:42.550Z"
+    },
+    {
+      "id": "1776217545336",
+      "title": "봄",
+      "description": "아이패드로 그리던 낙서가 일러스트가 된 경우입니다. ",
+      "images": [
+        "/uploads/1777429207502-kqitey.webp"
+      ],
+      "category": "illustration",
+      "createdAt": "2026-04-15T01:45:45.336Z"
+    },
+    {
+      "id": "1776217048398",
+      "title": "프시케",
+      "description": "프시케에 대한 이야기를 생각하던 와중에 떠오른 일러스트 입니다. 글레이징 기법을 사용해서 작업하였는데 채색보다 과정이 더 재미있는 거 같습니다.",
+      "images": [
+        "/uploads/1776217048386-7uj1k1.webp",
+        "/uploads/1777428883809-4hp7jq.webp"
+      ],
+      "category": "illustration",
+      "createdAt": "2026-04-15T01:37:28.398Z"
+    },
+    {
+      "id": "1776216945612",
+      "title": "구미호의 밥상",
+      "description": "간을 먹지 않는 구미호의 밥상에 대한 이야기\n",
+      "images": [
+        "/uploads/1776216945599-9mjrwh.webp"
+      ],
+      "category": "comic",
+      "createdAt": "2026-04-15T01:35:45.612Z"
+    },
+    {
+      "id": "1776216051339",
+      "title": "별을 품은 거인",
+      "description": "단편 만화에 들어갈 메인 캐릭터 구상을 위해 한 낙서.",
+      "images": [
+        "/uploads/1776216051328-kjl1xd.webp"
+      ],
+      "category": "sketch",
+      "createdAt": "2026-04-15T01:20:51.339Z"
+    }
+  ],
+  "workItems": [
+    {
+      "id": "1",
+      "title": "못난이",
+      "youtubeUrl": "https://youtu.be/DhIos84QHHk",
+      "description": "루시 \"못난이\" 뮤직비디오 작업\n\n배경 오브젝트 배치 및 모델링 작업을 했습니다. 코루마님과 첫 합을 맞추는 과정이라 많은 작업을 하진 못했지만 만족스러운 작업물이였습니다.",
+      "programs": [
+        "Blender 3.8"
+      ],
+      "processImages": [
+        "/uploads/1776821132116-iadogp.webp",
+        "/uploads/1776821132118-nfnx24.webp"
+      ],
+      "category": "lucy-motnani",
+      "createdAt": "2026-04-15T01:09:22.433Z"
+    },
+    {
+      "id": "2",
+      "title": "Live Love Laugh",
+      "youtubeUrl": "https://youtu.be/04AYO2utjJ4",
+      "description": "키스오브라이프 \"Live Love Laugh\" 작업\n\n애니메이션에서 사용할 캐릭터 더미 모델링과  배경을 모델링 및 텍스쳐링 했습니다.\n\n 반실사 느낌이 강한 스타일을 하던 제가 데포르메가 강한 코루마님 캐릭터 신체 비율로 더미 모델링을 하게 되니까 신선한 작업이습니다. 배경은 애니메이션 스타일로 작업하게 되었는데, Substance Painter로 배경 작업을 처음 진행해 보는 터라 정말 배우는 시간이었네요.\n\n3개월 정도의 호흡으로 작업했습니다만 다양한 종류의 3D 작업을 하느라 짧고 굵게 진행되었던 거 같습니다.\n",
+      "programs": [
+        "blender 3.8",
+        "Substance Painter"
+      ],
+      "processImages": [
+        "/uploads/1776820526528-c5aeef.webp",
+        "/uploads/1776820526531-x13tmy.webp",
+        "/uploads/1776820526532-it9e0k.webp",
+        "/uploads/1776820526534-kpifj7.webp",
+        "/uploads/1776820526535-e4buxg.webp"
+      ],
+      "category": "kol-lll",
+      "createdAt": "2026-04-15T01:09:22.433Z"
+    },
+    {
+      "id": "3",
+      "title": "블루아워",
+      "youtubeUrl": "https://youtu.be/oX5hFXCoFPQ?si=JgTR71gcZgOAbrMn",
+      "description": " 프로젝트 \"블루아워\" 작업\n\n2025년부터 현재까지 진행되고 있는 프로젝트입니다\n\n이전에 작업 과정보다 조금 더 수월하고 편리하게 진행하기 위해 의상까지 3D 모델링 된 캐릭터로 애니메이션을 잡고 선화를 들어가기로 정해졌습니다.\n\n데포르메 비율이 조정된 캐릭터 모델링 및 의상 시뮬레이션을 작업하였으며 사용될 배경 그리고 메인 소품으로 사용될 오브젝트가 있어서 노드까지 많이 만지게 된 작업입니다.\n\n큰 프로젝트인 만큼 오랫동안 작업하는 중이고 애정도 많이 가는 프로젝트입니다.\n\n메인 작업 이외에 굿즈로 사용된 SD 캐릭터 모델링까지 작업했습니다. 이전부터 로우 폴리곤으로 캐릭터 작업을 하고 싶었는데, 귀여워서 마음에 듭니다.",
+      "programs": [
+        "Blender 3.6",
+        "Blender 4.1",
+        "Substance Painter",
+        "Marvelous Designer"
+      ],
+      "processImages": [
+        "/uploads/1776218933451-alk59n.webp",
+        "/uploads/1776218607664-6d8rv2.webp",
+        "/uploads/1776218933445-6kms5b.webp",
+        "/uploads/1776218933453-8zfe3v.webp",
+        "/uploads/1776218933449-sww124.webp",
+        "/uploads/1776218933454-hiu4in.webp",
+        "/uploads/1777426654918-u1c5du.webp",
+        "/uploads/1777426654919-slytr7.webp",
+        "/uploads/1776218309666-p4ax4h.webp",
+        "/uploads/1776218309668-9rskiv.webp",
+        "/uploads/1777426654911-18a712.webp",
+        "/uploads/1777426654913-21rp3p.webp",
+        "/uploads/1777426654914-jzxqgi.webp",
+        "/uploads/1777426654916-0y9ie1.webp",
+        "/uploads/1777426654917-0hijb7.webp",
+        "/uploads/1777426654920-14x1tu.webp",
+        "/uploads/1777426654921-7hewlo.webp"
+      ],
+      "category": "bluehour",
+      "createdAt": "2026-04-15T01:09:22.433Z"
+    }
+  ]
+}
