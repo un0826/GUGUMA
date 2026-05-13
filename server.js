@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
 const path = require('path');
-const { existsSync, mkdirSync } = require('fs');
+const { existsSync, mkdirSync, readdirSync, cpSync } = require('fs');
 const { mkdir, writeFile } = require('fs/promises');
 const crypto = require('crypto');
 const multer = require('multer');
@@ -29,8 +29,9 @@ const HOST = process.env.HOST || '0.0.0.0';
 const PROJECT_DIR = __dirname;
 const DIST_DIR = path.join(PROJECT_DIR, 'dist');
 const PUBLIC_DIR = path.join(PROJECT_DIR, 'public');
-const UPLOADS_DIR = path.join(PUBLIC_DIR, 'uploads');
 const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(PROJECT_DIR, 'data');
+const UPLOADS_DIR = path.join(DATA_DIR, 'uploads');
+const BUNDLED_UPLOADS_DIR = path.join(PUBLIC_DIR, 'uploads');
 const NOT_FOUND_HTML = path.join(DIST_DIR, '404.html');
 
 if (!existsSync(DIST_DIR)) {
@@ -40,6 +41,23 @@ if (!existsSync(DIST_DIR)) {
 if (!existsSync(DATA_DIR)) {
   mkdirSync(DATA_DIR, { recursive: true });
 }
+
+function seedUploadsDirectory() {
+  mkdirSync(UPLOADS_DIR, { recursive: true });
+
+  if (!existsSync(BUNDLED_UPLOADS_DIR)) {
+    return;
+  }
+
+  const existingFiles = readdirSync(UPLOADS_DIR);
+  if (existingFiles.length > 0) {
+    return;
+  }
+
+  cpSync(BUNDLED_UPLOADS_DIR, UPLOADS_DIR, { recursive: true });
+}
+
+seedUploadsDirectory();
 
 // 미들웨어 설정
 app.set('trust proxy', 1);

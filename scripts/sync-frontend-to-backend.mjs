@@ -17,7 +17,7 @@ const backendStoreDir = path.join(backendDir, 'data')
 const backendStore = path.join(backendStoreDir, 'store.json')
 
 const frontendUploads = path.join(frontendDir, 'public', 'uploads')
-const backendUploads = path.join(backendDir, 'public', 'uploads')
+const backendUploads = path.join(backendDir, 'data', 'uploads')
 
 async function mustBeDirectory(dirPath) {
   const info = await stat(dirPath)
