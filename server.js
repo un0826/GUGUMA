@@ -237,6 +237,25 @@ app.use('/api', (err, req, res, next) => {
 
 // Static assets
 app.use('/uploads', express.static(UPLOADS_DIR));
+
+// Next export (App Router) sometimes requests __next.<route>.__PAGE__.txt
+// while the exported output is stored as __next.<route>/__PAGE__.txt.
+// Rewrite to the actual on-disk structure so prefetch/navigation doesn't 404.
+app.use((req, res, next) => {
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    return next();
+  }
+
+  const match = req.path.match(/^\/([^\/]+)\/(__next\.[^\/]+)\.__PAGE__\.txt$/);
+  if (!match) {
+    return next();
+  }
+
+  const [, routeSegment, nextDir] = match;
+  const suffix = req.url.slice(req.path.length); // preserve query string
+  req.url = `/${routeSegment}/${nextDir}/__PAGE__.txt${suffix}`;
+  return next();
+});
 app.use(express.static(DIST_DIR));
 
 function isAssetLikePath(requestPath) {
